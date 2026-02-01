@@ -16,6 +16,13 @@ By completing this task, you will learn:
 
 ## 🔧 Setup
 
+0. Create the Virtual Environment
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install --upgrade pip
+```
 1. **Install dependencies:**
    ```bash
    pip install -r requirements.txt
